@@ -85,8 +85,8 @@ def load_ct_array_and_image(ct_directory, **kwargs):
     #return the CT array and the CT image
     return ct_array, ct_image
 
-ct_array, _ =load_ct_array_and_image(ct_directory= "sample_data_images\patient_001\exam_1",
-                                     series_id_index= 0)
+# ct_array, _ =load_ct_array_and_image(ct_directory= "sample_data_images\patient_001\exam_1",
+#                                      series_id_index= 0)
 
 
 # * __extract 3D-image metadata__
@@ -170,8 +170,8 @@ def load_ct_image_metadata(ct_directory, **kwargs):
 
     return pd.DataFrame([metadata])
 
-load_ct_image_metadata(ct_directory= "sample_data_images\patient_001\exam_1",
-                       series_id_index= 0)
+# load_ct_image_metadata(ct_directory= "sample_data_images\patient_001\exam_1",
+#                        series_id_index= 0)
 
 
 # * __extract patient metadata__
@@ -279,9 +279,9 @@ def load_ct_patient_metadata(ct_directory, **kwargs):
     
     return pd.DataFrame([metadata])
 
-load_ct_patient_metadata(ct_directory= "sample_data_images\patient_001\exam_1",
-                         series_id_index= 0,
-                         dicom_index= 0)
+# load_ct_patient_metadata(ct_directory= "sample_data_images\patient_001\exam_1",
+#                          series_id_index= 0,
+#                          dicom_index= 0)
 
 
 # * __extract intensity metadata__
@@ -394,8 +394,8 @@ def load_ct_intensity_metadata(ct_directory, **kwargs):
     
     return pd.DataFrame([metadata])
 
-load_ct_intensity_metadata(ct_directory= "sample_data_images\patient_001\exam_1",
-                           series_id_index= 0)
+# load_ct_intensity_metadata(ct_directory= "sample_data_images\patient_001\exam_1",
+#                            series_id_index= 0)
 
 
 # * __HU histogram__
@@ -452,4 +452,4 @@ def hu_histogram(ct_array, **kwargs):
 
     return fig, ax
 
-hu_histogram(ct_array)
+# hu_histogram(ct_array)
